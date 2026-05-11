@@ -1,0 +1,29 @@
+.herosection {
+    background-image: linear-gradient(rgba(165, 135, 101, 0.6), rgba(157, 136, 90, 0.6)), 
+                      url('assett/hero 2(3).jpg');
+    height: 100vh;
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    background-position: center; 
+    width: 100%;
+    display: flex;
+    align-items: center; /* Memastikan konten tetap di tengah secara vertikal */
+}
+.logo{
+    width: 80px;
+    height: 45px;
+}
+.navigasi {
+    background-color: rgb(203, 170, 130);
+    transition: all 0.5s ease; /* Agar transisinya halus */
+}
+
+/* Tambahkan ini di bawahnya */
+.nav-full {
+    max-width: 100% !important; 
+    width: 100% !important;
+    margin: 0 !important;
+    box-shadow: rgb(32, 31, 31);
+    padding-left: 10%; /* Opsional: agar konten tidak terlalu mepet ke pinggir saat lebar */
+    padding-right: 10%;
+}

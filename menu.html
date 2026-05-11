@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.7.2/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="stylemenu.css">
+    <title>About Us | The Baker's Story</title>
+</head>
+<body class="bg-white font-sans">
+<header class="text-white body-font sticky top-0 z-50">
+  <div id="navbar" class="navigasi container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+    <a class="flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0">
+      <img src="assett/logo remove.png" class="logo">
+        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+    </a>
+    <nav class="md:mr-auto md:ml-4 md:py-1 md:pl-4 md:border-l md:border-gray-400	flex flex-wrap items-center text-base justify-center">
+      <a class="mr-5 hover:text-gray-900" href="index.html">Home</a>
+      <a class="mr-5 hover:text-gray-900" href="about.html">About</a>
+      <a class="mr-5 hover:text-gray-900" href="menu.html">Menu</a>
+      <a class="mr-5 hover:text-gray-900" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="herosection -mt-[92px] pt-[92px] min-h-screen">
+<section class="text-gray-600 body-font w-full">
+  <div class="container mx-auto flex px-5 py-24 flex-col items-center justify-center min-h-[60vh]">
+    <div class="w-full flex flex-col items-center text-center">
+     <h1 class="title-font sm:text-5xl text-4xl mb-4 font-extrabold text-white leading-tight">
+          We Have Special
+          <br class="hidden lg:inline-block"> To Our Lovely Customers
+        </h1>
+      <p class="mb-8 leading-relaxed text-gray-300">From crispy artisan loaves to buttery pastries, we bake perfection <br> into every golden crust.</p>
+    </div>
+    </div>
+  </div>
+</section>
+</div>
+<section id="produk" class="produk text-white body-font py-24">
+  <div class="container px-5 mx-auto">
+    <div class="flex justify-center space-x-4 mb-16">
+      <button id="btn-food" onclick="switchMenu('food')" class="px-8 py-2 border-2 border-[#8b3d30] text-[#8b3d30] font-bold rounded-full transition-all duration-300 bg-[#8b3d30] text-white">
+        Food
+      </button>
+      <button id="btn-drink" onclick="switchMenu('drink')" class="px-8 py-2 border-2 border-[#8b3d30] text-[#8b3d30] font-bold rounded-full transition-all duration-300 hover:bg-[#8b3d30] hover:text-white">
+        Drink
+      </button>
+    </div>
+
+    <div id="menu-food" class="flex flex-wrap -m-4 justify-center">
+<section id="produk" class="produk text-white body-font">
+  <div class="container px-5 mx-auto">
+<div class="flex flex-wrap -m-4 justify-center">
+  
+  <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+    <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+      <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+        <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/galery 5.jpeg">
+      </a>
+      <div class="flex justify-between items-start text-white">
+        <div>
+          <h2 class="text-lg font-semibold leading-tight">Bomboloni</h2>
+          <p class="text-gray-500 text-sm italic">Italian Classic Donuts</p>
+        </div>
+        <span class="font-bold text-xl">$40</span>
+      </div>
+      <div class="flex justify-end mt-4">
+        <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">
+          Add
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+    <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+      <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+        <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/galery 1.jpeg">
+      </a>
+      <div class="flex justify-between items-start text-white">
+        <div>
+          <h2 class="text-lg font-semibold leading-tight">Frech Croisanyt</h2>
+          <p class="text-gray-500 text-sm italic">Butter Delight</p>
+        </div>
+        <span class="font-bold text-xl">$25</span>
+      </div>
+      <div class="flex justify-end mt-4">
+        <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">
+          Add
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+    <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+      <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+        <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/galery 2.jpeg">
+      </a>
+      <div class="flex justify-between items-start text-white">
+        <div>
+          <h2 class="text-lg font-semibold leading-tight">Crispy Soes</h2>
+          <p class="text-gray-500 text-sm italic">Sweet and Salty</p>
+        </div>
+        <span class="font-bold text-xl">$30</span>
+      </div>
+      <div class="flex justify-end mt-4">
+        <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">
+          Add
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+    <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+      <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+        <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/galery 3.jpeg">
+      </a>
+      <div class="flex justify-between items-start text-white">
+        <div>
+          <h2 class="text-lg font-semibold leading-tight">French Croissant</h2>
+          <p class="text-gray-500 text-sm italic">Butter Delight</p>
+        </div>
+        <span class="font-bold text-xl">$30</span>
+      </div>
+      <div class="flex justify-end mt-4">
+        <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">
+          Add
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+    <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+      <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+        <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/galery 4.jpeg">
+      </a>
+      <div class="flex justify-between items-start text-white">
+        <div>
+          <h2 class="text-lg font-semibold leading-tight">Bomboloni</h2>
+          <p class="text-gray-500 text-sm italic">Italian Classic Donut</p>
+        </div>
+        <span class="font-bold text-xl">$30</span>
+      </div>
+      <div class="flex justify-end mt-4">
+        <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">
+          Add
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+    <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+      <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+        <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/galery 6.jpeg">
+      </a>
+      <div class="flex justify-between items-start text-white">
+        <div>
+          <h2 class="text-lg font-semibold leading-tight">French Croissant</h2>
+          <p class="text-gray-500 text-sm italic">Butter Delight</p>
+        </div>
+        <span class="font-bold text-xl">$30</span>
+      </div>
+      <div class="flex justify-end mt-4">
+        <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">
+          Add
+        </button>
+      </div>
+    </div>
+  </div>
+
+</div>
+  </div>
+</section>
+      </div>
+
+    <div id="menu-drink" class="hidden flex flex-wrap -m-4 justify-center">
+      <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+        <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+          <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+            <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/drink 1.jpg">
+          </a>
+          <div class="flex justify-between items-start text-white">
+            <div>
+              <h2 class="text-lg font-semibold leading-tight">Americano</h2>
+              <p class="text-gray-500 text-sm italic">Fresh Brewed Coffee</p>
+            </div>
+            <span class="font-bold text-xl">$15</span>
+          </div>
+          <div class="flex justify-end mt-4">
+            <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">Add</button>
+          </div>
+        </div>  
+      </div>
+      <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+        <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+          <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+            <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/drink 2.jpg">
+          </a>
+          <div class="flex justify-between items-start text-white">
+            <div>
+              <h2 class="text-lg font-semibold leading-tight">Matcha Late</h2>
+              <p class="text-gray-500 text-sm italic">Ceremonial of matcha and milk</p>
+            </div>
+            <span class="font-bold text-xl">$15</span>
+          </div>
+          <div class="flex justify-end mt-4">
+            <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">Add</button>
+          </div>
+        </div>  
+      </div>
+      <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+        <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+          <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+            <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/drink 3.jpg">
+          </a>
+          <div class="flex justify-between items-start text-white">
+            <div>
+              <h2 class="text-lg font-semibold leading-tight">Caramel Macchiato</h2>
+              <p class="text-gray-500 text-sm italic">Espresso with Buttery Caramel</p>
+            </div>
+            <span class="font-bold text-xl">$15</span>
+          </div>
+          <div class="flex justify-end mt-4">
+            <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">Add</button>
+          </div>
+        </div>  
+      </div>
+      <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+        <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+          <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+            <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/drink 4.jpg">
+          </a>
+          <div class="flex justify-between items-start text-white">
+            <div>
+              <h2 class="text-lg font-semibold leading-tight">Mojitto</h2>
+              <p class="text-gray-500 text-sm italic">Fresh Berries, Lime & Fizzy Soda</p>
+            </div>
+            <span class="font-bold text-xl">$15</span>
+          </div>
+          <div class="flex justify-end mt-4">
+            <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">Add</button>
+          </div>
+        </div>  
+      </div>
+      <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+        <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+          <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+            <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/drink 5.jpg">
+          </a>
+          <div class="flex justify-between items-start text-white">
+            <div>
+              <h2 class="text-lg font-semibold leading-tight">Hazelnut Choco</h2>
+              <p class="text-gray-500 text-sm italic">Premium Cocoa with Toasted Nut</p>
+            </div>
+            <span class="font-bold text-xl">$15</span>
+          </div>
+          <div class="flex justify-end mt-4">
+            <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">Add</button>
+          </div>
+        </div>  
+      </div>
+      <div class="p-4 w-full md:w-1/2 lg:w-1/3">
+        <div class="bg-[#1a1a1a] p-4 rounded-sm border-4 border-gray-900 transition-all duration-300 hover:shadow-4xl hover:-translate-y-2">
+          <a class="block relative h-64 rounded-lg overflow-hidden mb-4">
+            <img alt="produk" class="object-cover object-center w-full h-full block" src="assett/drink 6.jpg">
+          </a>
+          <div class="flex justify-between items-start text-white">
+            <div>
+              <h2 class="text-lg font-semibold leading-tight">Gray Cheese Tea</h2>
+              <p class="text-gray-500 text-sm italic">Fragrant Tea with Sea Salt Foam</p>
+            </div>
+            <span class="font-bold text-xl">$15</span>
+          </div>
+          <div class="flex justify-end mt-4">
+            <button class="bg-[#8b3d30] text-white px-6 py-1.5 rounded-md text-sm font-medium hover:bg-[#a04a3a]">Add</button>
+          </div>
+        </div>  
+      </div>
+<section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-col text-center w-full mb-16">
+      <h1 class="relative inline-block mx-auto text-3xl font-bold title-font text-black   mb-2 mt-2 group cursor-default">
+        Our Spesial Menu
+      <span class="absolute -bottom-3 left-1/2 w-0 h-[2px] bg-gray-900 rounded-full transition-all duration-300 transform -translate-x-1/2 group-hover:w-1/2"></span>
+      </h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base mt-2">Explore our curated selection of top-tier pastries. Featuring our house-special Cromboloni with its signature spiral layers and rich fillings, alongside a variety of artisanal treats designed to brighten your day.</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative h-64 w-full"> 
+        <img alt="gallery" class="absolute inset-0 w-full h-full object-cover       object-center" src="assett/roti 1.jpeg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-transparent bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-400 mb-1">OUR PRODYCT</h2>
+            <h1 class="title-font text-lg font-medium text-white mb-3">Cinammon Donut</h1>
+            <p class="leading-relaxed text-gray-300">Soft, golden donut dusted with aromatic cinnamon sugar. Pure comfort in every bite.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative h-64 w-full"> 
+        <img alt="gallery" class="absolute inset-0 w-full h-full object-cover       object-center" src="assett/roti 2.jpeg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-transparent bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-400 mb-1">OUR PRODUCT</h2>
+            <h1 class="title-font text-lg font-medium text-white mb-3">Chocolate Drizzled Croissant</h1>
+            <p class="leading-relaxed text-gray-300">Flaky, buttery layers of handmade croissant, finished with a rich drizzle of premium melted chocolate.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative h-64 w-full"> 
+        <img alt="gallery" class="absolute inset-0 w-full h-full object-cover       object-center" src="assett/roti 3.jpeg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-transparent bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-400 mb-1">OUR PRODUCT</h2>
+            <h1 class="title-font text-lg font-medium text-white mb-3">Soft Cookies</h1>
+            <p class="leading-relaxed text-gray-300">Chewy, melt-in-your-mouth cookies loaded with premium chocolate chunks. Soft on the inside, golden on the outside.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative h-64 w-full"> 
+        <img alt="gallery" class="absolute inset-0 w-full h-full object-cover       object-center" src="assett/roti 4.jpeg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-transparent bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-400 mb-1">OUR PRODUCT</h2>
+            <h1 class="title-font text-lg font-medium text-white mb-3">Original Sourdough</h1>
+            <p class="leading-relaxed text-gray-300">Classic crusty sourdough made with just flour, water, and sea salt. Naturally leavened and full of flavor.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative h-64 w-full"> 
+        <img alt="gallery" class="absolute inset-0 w-full h-full object-cover       object-center" src="assett/roti 5.jpg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-transparent bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-400 mb-1">OUR PRODUCT</h2>
+            <h1 class="title-font text-lg font-medium text-white mb-3"> Chocolate Sourdough</h1>
+            <p class="leading-relaxed text-gray-300">Dark, chewy, and naturally leavened. Experience the unique harmony of artisan sourdough and premium chocolate..</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/3 sm:w-1/2 p-4">
+        <div class="flex relative h-64 w-full"> 
+        <img alt="gallery" class="absolute inset-0 w-full h-full object-cover       object-center" src="assett/roti 7.jpg">
+          <div class="px-8 py-10 relative z-10 w-full border-4 border-transparent bg-black/60 opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <h2 class="tracking-widest text-sm title-font font-medium text-indigo-400 mb-1">OUR PRODUCT</h2>
+            <h1 class="title-font text-lg font-medium text-white mb-3">Original Baguette</h1>
+            <p class="leading-relaxed text-gray-300">Freshly baked artisan baguette. The perfect crusty companion for your favorite butter, cheese, or soup.</p>
+          </div>
+        </div>
+      </div> 
+      </div>
+    </div>
+  </div>
+</section>
+<section class="testimonial text-gray-600 body-font">
+    <div class="flex flex-col text-center w-full mb-0">
+      <h1 class="relative inline-block mx-auto text-3xl font-bold title-font text-black   mb-2 mt-2 group cursor-default">
+        Testimonilas
+      <span class="absolute -bottom-3 left-1/2 w-0 h-[2px] bg-gray-900 rounded-full transition-all duration-300 transform -translate-x-1/2 group-hover:w-1/2"></span>
+      </h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base mt-2">Let's see how our customers saaid to our store and our special menu.</p>
+    </div>
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/3 lg:mb-0 mb-6 p-4">
+        <div class="h-full text-center">
+          <img alt="testimonial" class="w-20 h-20 mb-8 object-cover object-center rounded-full inline-block border-2 border-gray-200 bg-gray-100" src="assett/foto2.avif">
+          <p class="leading-relaxed">The best sourdough in town! Perfectly crunchy and always fresh</p>
+          <span class="inline-block h-1 w-10 rounded bg-yellow-500 mt-6 mb-4"></span>
+          <h2 class="text-gray-900 font-medium title-font tracking-wider text-sm">Danielle</h2>
+          <p class="text-gray-500">Customers</p>
+        </div>
+      </div>
+      <div class="lg:w-1/3 lg:mb-0 mb-6 p-4">
+        <div class="h-full text-center">
+          <img alt="testimonial" class="w-20 h-20 mb-8 object-cover object-center rounded-full inline-block border-2 border-gray-200 bg-gray-100" src="assett/foto 1.jpg">
+          <p class="leading-relaxed">Authentic, buttery, and flaky croissants. Just like in Paris!</p>
+          <span class="inline-block h-1 w-10 rounded bg-yellow-500 mt-6 mb-4"></span>
+          <h2 class="text-gray-900 font-medium title-font tracking-wider text-sm">Edward Martin</h2>
+          <p class="text-gray-500">Customers</p>
+        </div>
+      </div>
+      <div class="lg:w-1/3 lg:mb-0 p-4">
+        <div class="h-full text-center">
+          <img alt="testimonial" class="w-20 h-20 mb-8 object-cover object-center rounded-full inline-block border-2 border-gray-200 bg-gray-100" src="assett/foto 3.jpg">
+          <p class="leading-relaxed">Amazing quality and friendly service. My daily go-to bakery.</p>
+          <span class="inline-block h-1 w-10 rounded bg-yellow-500 mt-6 mb-4"></span>
+          <h2 class="text-gray-900 font-medium title-font tracking-wider text-sm">Alicia Lily</h2>
+          <p class="text-gray-500">Curtomers</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="text-gray-600 body-font border-t border-gray-200 mt-20">
+  
+  <div class="bg-[#8E7356]"> <div class="container mx-auto py-4 px-5 flex flex-wrap flex-col sm:flex-row items-center overflow-hidden">
+      <div class="flex items-center sm:justify-start justify-center">
+        <img src="assett/logo remove.png" alt="Brand Logo" class="h-16 w-auto object-contain brightness-0 invert"> 
+        </div>
+      
+      <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
+        <a class="text-white hover:text-orange-200 transition-colors">
+          <svg fill="currentColor" class="w-6 h-6" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg>
+        </a>
+        <a class="ml-4 text-white hover:text-orange-200 transition-colors">
+          <svg fill="currentColor" class="w-6 h-6" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg>
+        </a>
+        <a class="ml-4 text-white hover:text-orange-200 transition-colors">
+          <svg fill="none" stroke="currentColor" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
+          </svg>
+        </a>
+      </span>
+    </div>
+  </div>
+
+  <div class="bg-[#E5D3BC]"> <div class="container px-5 py-12 mx-auto flex md:items-start md:flex-row md:flex-nowrap flex-wrap flex-col">
+      
+      <div class="lg:w-1/4 md:w-1/2 w-full px-2">
+        <h2 class="title-font font-bold text-[#4E342E] tracking-widest text-sm mb-4 uppercase">Information</h2>
+        <nav class="list-none mb-10 space-y-2 text-sm">
+          <li><a class="text-[#5D4037] hover:text-white cursor-pointer transition-colors" href="about.html">About Us</a></li>
+          <li><a class="text-[#5D4037] hover:text-white cursor-pointer transition-colors">Testimonials</a></li>
+          <li><a class="text-[#5D4037] hover:text-white cursor-pointer transition-colors" href="menu.html">Menu</a></li>
+        </nav>
+      </div>
+
+      <div class="lg:w-1/4 md:w-1/2 w-full px-2">
+        <h2 class="title-font font-bold text-[#4E342E] tracking-widest text-sm mb-4 uppercase">Services</h2>
+        <nav class="list-none mb-10 space-y-2 text-sm">
+          <li><a class="text-[#5D4037] hover:text-white cursor-pointer transition-colors">Contact</a></li>
+          <li><a class="text-[#5D4037] hover:text-white cursor-pointer transition-colors">Operation</a></li>
+          <li><a class="text-[#5D4037] hover:text-white cursor-pointer transition-colors">Galerry</a></li>
+        </nav>
+      </div>
+
+      <div class="lg:w-1/2 md:w-full w-full px-2 space-y-4 flex flex-col items-end">
+        <div class="flex items-start bg-[#EFEBE9] p-3 rounded-xl border border-[#BCAAA4] w-full max-w-sm shadow-sm">
+          <img src="assett/enak 2.jpg" alt="Gedung 1" class="w-16 h-16 object-cover rounded-lg flex-shrink-0">
+          <div class="ml-4">
+            <p class="text-xs font-bold text-[#4E342E]">Cake & Pastry
+            </p>
+            <p class="text-[10px] text-[#6D4C41] leading-tight">Spesial signature to our curtomers</p>
+          </div>
+        </div>
+
+        <div class="flex items-start bg-[#EFEBE9] p-3 rounded-xl border border-[#BCAAA4] w-full max-w-sm shadow-sm">
+          <img src="assett/enak 1.jpg" alt="Gedung 2" class="w-16 h-16 object-cover rounded-lg flex-shrink-0">
+          <div class="ml-4">
+            <p class="text-xs font-bold text-[#4E342E]">Special Sourdough</p>
+            <p class="text-[10px] text-[#6D4C41] leading-tight">Special fermentation to our customers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>
